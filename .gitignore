@@ -1,0 +1,13 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+
+# Keep school and personal files out of the repo
+*.docx
+*.pdf
+*.pptx
+
+# Data
+data/
+*.csv
