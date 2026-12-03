@@ -60,8 +60,4 @@ The SARIMA grid search in Part B takes a few minutes.
 - `customers.csv`: 200 mall customers (age, gender, annual income, spending score from 1 to 100)
 - `energy_consumption.csv`: monthly gas (tons), electricity (MWh) and water (tons) consumption, Jan 1990 – Jan 2023
 
-## Context
-
-This was an AI & Machine Learning (ST1511) assignment in the Diploma in Applied AI & Analytics at Singapore Polytechnic. The notebooks have been reworked for this repository.
-
 **Tools:** Python · pandas · scikit-learn · statsmodels · Matplotlib · Seaborn
